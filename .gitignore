@@ -1,0 +1,8 @@
+# Hemligheter och lokala filer
+.env
+.env.*
+*.local
+.DS_Store
+Thumbs.db
+node_modules/
+.claude/settings.local.json
